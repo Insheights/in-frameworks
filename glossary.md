@@ -48,7 +48,7 @@ The named layers 3E measures and CVDM activates, from broadest to most granular.
 | **Information Concept** | A named piece of business information a value stage needs or produces, such as an application or a verification status, in the terms the business uses for it. It is defined once, has an owner, and feeds the capabilities that act on it. |
 | **Product / Service** | The delivered offering through which customers access and use value. |
 | **Value Proposition** | What a value stream promises to deliver to its stakeholder, realized as that stakeholder's outcome. |
-| **Customer Outcome** | What a value proposition promises its customer at a value stage, stated as a result the customer can confirm. It is a target until the stage's outcome, the customer's and not a product measure, is read within its target band (provisional until calibrated); a reading below band leaves it a target. These are the customer outcomes a Core team owns at its stages, which evidence the value-stream outcome: the CVDM element is the type, and each team's customer outcomes are its instances. Distinct from [Customer Value](8-values.md), one of the 8 Values. |
+| **Customer Outcome** | What a value proposition promises its customer at a value stage, stated as a result the customer can confirm. It is a target until the stage's outcome, the customer's and not a product proxy, is read within its target band (provisional until calibrated); a reading below band leaves it a target. These are the customer outcomes a Core team owns at its stages, which evidence the value-stream outcome: the element is the type, and each team's customer outcomes are its instances. Distinct from [Customer Value](8-values.md#1-customer-value), one of the 8 Values. |
 
 ---
 
@@ -119,7 +119,7 @@ Every arrow in the IIVCS diagrams carries a label from this vocabulary, and a wo
 | **operationalizes** | Makes repeatable in practice | CVDM: Process → Capability |
 | **participates in** | Takes part in | CVDM: Stakeholder → Value Stage |
 | **produces** | Brings about as a result | PTS: product team → Business / Customer Outcomes |
-| **realizes** | Achieves the promised result. Evidenced by the value stage's outcome read within its target band, provisional until calibrated ([CVDM guide, Step 2](guides/cvdm-practitioners-guide.md#step-2--define-value-stages-and-their-value-propositions)), not by the customer's say-so; drawn before any reading, the link is a target | CVDM: Customer/User → Customer Outcome |
+| **realizes** | Achieves the promised result. Evidenced by the value stage's outcome read within its target band ([CVDM guide, Step 2](guides/cvdm-practitioners-guide.md#step-2--define-value-stages-and-their-value-propositions)), not by the customer's say-so; until then the link is a target (see [Customer Outcome](#architecture-elements)) | CVDM: Customer/User → Customer Outcome |
 | **re-prioritizes, re-allocates** | Changes the rank order, and moves resources, in response to results | PTS: Objectives by value stream → product team |
 | **serves** | Offers the customer the means to pursue the target. Evidenced by the customer's use of the offering ([Customer AER](aer.md)), not by the outcome | CVDM: Product/Service → Customer Outcome |
 | **sets** | Defines what the target must achieve | OSM: Strategic Value Creation → Governance & Measurement (*value priorities*); Governance & Measurement → Execution & Deployment (*value-stream outcomes*). PTS: Objectives by value stream → product team (*value-stream outcomes*) |
