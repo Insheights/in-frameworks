@@ -283,7 +283,7 @@ CVDM applies to any organization that realizes value for someone through a journ
 **Steps**
 
 1. Map the customer journey to the value stream — *Which value stage serves each journey step?*
-2. Define value stages and value propositions — *What outcome does each stage deliver and prove?*
+2. Define value stages and value propositions — *Which customer outcome does each stage fulfill, and what proves it?*
 3. Operationalize capabilities, processes, products/services, information concepts — *What enables each stage?*
 4. Instrument 3E + Customer AER — *Is value used, felt, achieved — and adopted, engaged, retained?*
 5. Activate the five feedback loops — *How does signal surface and return upstream?*
