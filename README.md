@@ -195,6 +195,9 @@ The feedback runs upstream — CVDM to PTS to OSM — customer signals becoming 
 - [8 Values Practitioners Guide](guides/8-values-practitioners-guide.md)
 - [AER Practitioners Guide](guides/aer-practitioners-guide.md)
 
+**Templates** ([templates/](templates/))
+- [IIVCS Templates](templates/README.md) — fill-in forms for the guides' outputs, one file per guide, with worked examples linked from the IIVCS article series
+
 **Reference**
 - [Glossary](glossary.md) — terms, acronyms, and external frameworks
 
