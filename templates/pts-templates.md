@@ -20,7 +20,7 @@ The last clause holds the stream's rejection condition: the result, named in adv
 
 ## Executability read
 
-**Guide steps:** [Step 1](../guides/pts-practitioners-guide.md#step-1--receive-governed-priorities-and-confirm-value-stream-outcomes), the early read for each priority, and [Step 5](../guides/pts-practitioners-guide.md#step-5--activate-the-feedback-and-learning-loop), the roll-up to each OSM decision forum. It goes to the Organization Strategy Model (OSM) decision forum, and out of cycle when critical.
+**Guide steps:** [Step 1](../guides/pts-practitioners-guide.md#step-1--receive-governed-priorities-and-confirm-value-stream-outcomes), the early read for each priority, and [Step 5](../guides/pts-practitioners-guide.md#step-5--activate-the-feedback-and-learning-loop), the roll-up to each Organization Strategy Model (OSM) decision forum. It goes to the OSM decision forum, and out of cycle when critical.
 
 | Field | Entry |
 |---|---|

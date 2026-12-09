@@ -12,7 +12,7 @@ Words in **[brackets]** are blanks to fill in. Before the first session, send th
 
 | Section | What you write |
 |---|---|
-| **Identity statement** | Values **[…]**; Mission **[…]**; Vision **[…]**, confirmed by **[who]** on **[date]** |
+| **Identity statement** | Values **[…]**; Mission **[…]**; Vision **[…]**, confirmed by **[who]** on **[date]**, or a working Vision flagged for later resolution |
 | **Context picture** | **[the internal and external context, competitive and customer evidence, stakeholder expectations, enterprise risk and Product Mindset maturity, reconciled into one picture of where the organization stands]** |
 | **Diagnosis** | The key challenge: **[the one or two challenges that matter most, and why they are hard, in two or three sentences]**. It becomes the Diagnosis in the [One-Page Strategy](#one-page-strategy) |
 | **Shared by leadership?** | **[yes / no: the diagnoses that differ, and how they will be resolved before Step 2]** |

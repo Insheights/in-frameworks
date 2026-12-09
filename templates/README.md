@@ -2,7 +2,7 @@
 
 Fill-in forms for the outputs of the six practitioner guides of the Insheights Integrated Value Creation System (IIVCS). Each guide has one file. Each template names the guide step it serves. The guide defines each field; the template gives you a form to fill in.
 
-Many templates come from the IIVCS article series. There they are filled in for Stocklight, an illustrative composite company that the series follows from strategy through delivery and back. Each such template links to its article for the worked example. The forms here use the guides' terms; the articles are written for readers and may word a blank differently. Forms with no worked example have not yet been used in the field. More templates are added as the series reaches each guide.
+Many templates come from the IIVCS article series. There they are filled in for Stocklight, an illustrative composite company that the series follows from strategy through delivery and back. Each such template links to its article for the worked example. The forms here use the guides' terms; the articles are written for readers and may word a blank differently. Forms with no worked example have none yet. More templates are added as the series reaches each guide.
 
 | Template | Guide step | Worked example |
 |---|---|---|
@@ -64,7 +64,7 @@ Every guide opens with a **Before You Start** list of what to gather before the 
 The guides name these outputs, but they have no form here yet. Until one exists, work from the guide step's **Output** line.
 
 - **OSM** — Step 4: the priority-to-value-stream map and the cascade. Step 5: the reconciliation model, the handoff to PTS, and the strategy clarity baseline. Step 6: the strategic governance cadence (forums, owners, out-of-cycle triggers, decision rules).
-- **PTS** — Step 1: the value-stream-to-outcome map and the build plan for each chartered stream. Step 2: the activated Product Operating Model (POM). Step 3: the team topology beyond each team's capabilities. Step 4: the running product lifecycle. Step 5: the operational feedback intake from CVDM.
+- **PTS** — Step 1: the value-stream-to-outcome map and the build plan for each chartered stream. Step 2: the activated Product Operating Model (POM). Step 3: the team topology beyond each team's capabilities. Step 4: the running product lifecycle. Step 5: the operational feedback intake from CVDM; its Organizational AER measurement is covered by the AER templates.
 - **CVDM** — Step 3: the operational definition per value stage. Step 4: 3E and Customer AER instrumentation, in part; the 3E instrumentation worksheet and the AER indicator set cover the rest.
 - **3E** — Step 4: the baseline profile's diagnostic conclusion and prioritized action. Step 5: the governance cadence.
 - **AER** — Step 6: the review cadence, out-of-cycle triggers, handover rule and return path.
