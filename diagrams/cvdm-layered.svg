@@ -4,11 +4,11 @@
     Layout
     - Element boxes are 192 x 48. Instance circles (B, C, ...) are 48 across (r=24) at x=750, 805, 860.
     - Layer bands (Customer Journey, Value Proposition, Value Stream) span x=120..900, 80 high.
-    - Element column x=444..636 (centre 540): Customer/User, Journey Step A, Value A, Product/Service A, Value Stage A.
+    - Element column x=444..636 (centre 540): Customer/User, Journey Step A, Customer Outcome A, Product/Service A, Value Stage A.
       Capability and Process are aligned with Value Stage A (x=444..636); Information Concept sits beside Process (x=700..892). Enables and operationalizes run straight
       at x=572, Value Stage A's right bottom point (bottom thirds: 508 participates in, 572 enables). Stakeholder under x=290.
     - Connection points are evenly spaced per edge (thirds of the edge where two arrows share it).
-    - Left-margin lines: x=50 (experiences, delivers) and x=80 (undergoes). Right: x=700 (reaches, 4, 5), x=960 (1, 3).
+    - Left-margin lines: x=50 (experiences, delivers) and x=80 (undergoes). Right: x=700 (realizes, 4, 5), x=960 (1, 3).
     - Grey = work flow (verb, upright). Blue = feedback flow (italic), numbered 1-5 as a diagnostic sequence: experience feedback,
       journey insights, delivery learning, performance optimization, strategic signals (feedback.md).
       Loop 2 (journey insights) runs Customer Journey band -> Value Proposition band at x=300, left of the triggers line (x=360).
@@ -58,7 +58,7 @@
 
   <rect x="120" y="380" width="780" height="80" rx="3" fill="#FAE6DA" stroke="#E8873C" stroke-width="2"/>
   <text class="h dark" x="130" y="402">Value Proposition</text>
-  <text class="t dark" x="130" y="422">promises Values</text>
+  <text class="t dark" x="130" y="422">promises Customer Outcomes</text>
 
   <rect x="120" y="650" width="780" height="80" rx="3" fill="#F8DDE0" stroke="#D9465A" stroke-width="2"/>
   <text class="h dark" x="130" y="672">Value Stream</text>
@@ -82,21 +82,21 @@
   <path class="work" d="M444,290 H360 V698 H440"/>
   <text class="lbl" x="402" y="284" text-anchor="middle">triggers</text>
 
-  <!-- Value Stage A -> Value A: fulfills -->
+  <!-- Value Stage A -> Customer Outcome A: fulfills -->
   <path class="work" d="M444,682 H400 V420 H440"/>
   <text class="lbl" x="408" y="625">fulfills</text>
 
-  <!-- Product/Service A -> Value A: delivers -->
+  <!-- Product/Service A -> Customer Outcome A: serves -->
   <path class="work" d="M540,524 V448"/>
-  <text class="lbl" x="548" y="490">delivers</text>
+  <text class="lbl" x="548" y="490">serves</text>
 
   <!-- Value Stage A -> Product/Service A: experienced through -->
   <path class="work" d="M540,666 V576"/>
   <text class="lbl" x="548" y="625">experienced through</text>
 
-  <!-- Value A -> Customer/User: reaches -->
-  <path class="work" d="M636,412 H700 V188 H640"/>
-  <text class="lbl" x="708" y="358">reaches</text>
+  <!-- Customer/User -> Customer Outcome A: realizes -->
+  <path class="work" d="M636,188 H700 V412 H640"/>
+  <text class="lbl" x="708" y="358">realizes</text>
 
   <!-- Stakeholder -> Value Stage A: participates in -->
   <path class="work" d="M290,790 V750 H508 V718"/>
@@ -125,7 +125,7 @@
   <text class="lblf" x="968" y="486">5. strategic</text>
   <text class="lblf" x="968" y="502">signals</text>
 
-  <!-- 3. Value A -> Value Stage A: delivery learning -->
+  <!-- 3. Customer Outcome A -> Value Stage A: delivery learning -->
   <path class="fb" d="M636,428 H700 V682 H640"/>
   <text class="lblf" x="708" y="625">3. delivery learning</text>
 
@@ -145,7 +145,7 @@
   <circle cx="860" cy="290" r="24" fill="#F0C350"/><text class="ct dark" x="860" y="295">…</text>
 
   <rect x="444" y="396" width="192" height="48" rx="3" fill="#E8873C"/>
-  <text class="c wht" x="540" y="425">Value A</text>
+  <text class="c wht" x="540" y="425">Customer Outcome A</text>
   <circle cx="750" cy="420" r="24" fill="#E8873C"/><text class="ct wht" x="750" y="425">B</text>
   <circle cx="805" cy="420" r="24" fill="#E8873C"/><text class="ct wht" x="805" y="425">C</text>
   <circle cx="860" cy="420" r="24" fill="#E8873C"/><text class="ct wht" x="860" y="425">…</text>

@@ -48,6 +48,7 @@ The named layers 3E measures and CVDM activates, from broadest to most granular.
 | **Information Concept** | A named piece of business information a value stage needs or produces, such as an application or a verification status, in the terms the business uses for it. It is defined once, has an owner, and feeds the capabilities that act on it. |
 | **Product / Service** | The delivered offering through which customers access and use value. |
 | **Value Proposition** | What a value stream promises to deliver to its stakeholder, realized as that stakeholder's outcome. |
+| **Customer Outcome** | What a value proposition promises its customer at a value stage, stated as a result the customer can confirm. It is a target until the stage's outcome, the customer's and not a product proxy, is read within its target band (provisional until calibrated); a reading below band leaves it a target. These are the customer outcomes a Core team owns at its stages, which evidence the value-stream outcome: the element is the type, and each team's customer outcomes are its instances. Distinct from [Customer Value](8-values.md#1-customer-value), one of the 8 Values. |
 
 ---
 
@@ -99,7 +100,7 @@ Every arrow in the IIVCS diagrams carries a label from this vocabulary, and a wo
 |---|---|---|
 | **constrains** | Sets limits the target must stay within | OSM: Enterprise Risk Mgmt → Strategic Value Creation (risk appetite) |
 | **decides** | Makes the choice | OSM: Leadership Direction → Strategic Value Creation |
-| **delivers** | Produces and hands over the value that was promised | CVDM: Value Stream → Value Proposition; Product/Service → Value |
+| **delivers** | Produces and hands over the value that was promised | CVDM: Value Stream → Value Proposition |
 | **drives** | Causes the target to move; here, 3E performance produces the AER response, and AER behavior produces the 8 Values | Measurement Architecture: 3E → AER; AER → 8 Values |
 | **directs** | Sets the direction the target moves toward | OSM: Vision → Strategic Value Creation |
 | **empower** | Equips and authorizes people to own and act | PTS: POM Enablers → product team |
@@ -108,7 +109,7 @@ Every arrow in the IIVCS diagrams carries a label from this vocabulary, and a wo
 | **experiences** | Encounters directly | CVDM: Customer/User → Value Proposition |
 | **feed / feeds** | Supplies what the target needs, when it needs it: the signal a measure reads, or the information a capability acts on | CVDM: Information Concept → Capability. Measurement Architecture: Customer Journey Steps → AER (customer track); Product Team & Product Operating Model → AER (organization track) |
 | **flags risk** | Raises a risk signal for the target to act on | OSM: Enterprise Risk Mgmt → Governance & Measurement; → Execution & Deployment |
-| **fulfills** | Meets a promise | CVDM: Value Stage → Value |
+| **fulfills** | Meets a promise | CVDM: Value Stage → Customer Outcome |
 | **funds** | Commits budget and capacity | OSM: Governance & Measurement → Execution & Deployment. PTS: Objectives by value stream → product team |
 | **gives purpose** | Supplies the reason the target exists | OSM: Mission → Strategic Value Creation |
 | **governs conduct** | Sets how the target must behave | OSM: Values → Governance & Measurement (outcomes are read against Values) |
@@ -118,8 +119,9 @@ Every arrow in the IIVCS diagrams carries a label from this vocabulary, and a wo
 | **operationalizes** | Makes repeatable in practice | CVDM: Process → Capability |
 | **participates in** | Takes part in | CVDM: Stakeholder → Value Stage |
 | **produces** | Brings about as a result | PTS: product team → Business / Customer Outcomes |
-| **reaches** | Arrives at the customer, where the value is realized as an outcome | CVDM: Value → Customer/User |
+| **realizes** | Achieves the promised result. Evidenced by the value stage's outcome read within its target band ([CVDM guide, Step 2](guides/cvdm-practitioners-guide.md#step-2--define-value-stages-and-their-value-propositions)), not by the customer's say-so; until then the link is a target (see [Customer Outcome](#architecture-elements)) | CVDM: Customer/User → Customer Outcome |
 | **re-prioritizes, re-allocates** | Changes the rank order, and moves resources, in response to results | PTS: Objectives by value stream → product team |
+| **serves** | Offers the customer the means to pursue the target. Evidenced by the customer's use of the offering ([Customer AER](aer.md)), not by the outcome | CVDM: Product/Service → Customer Outcome |
 | **sets** | Defines what the target must achieve | OSM: Strategic Value Creation → Governance & Measurement (*value priorities*); Governance & Measurement → Execution & Deployment (*value-stream outcomes*). PTS: Objectives by value stream → product team (*value-stream outcomes*) |
 | **shapes** | Influences the form of | OSM: Stakeholder & Customer Expectations → Strategic Value Creation |
 | **triggers** | Starts | CVDM: Journey Step → Value Stage |
@@ -136,7 +138,7 @@ Every arrow in the IIVCS diagrams carries a label from this vocabulary, and a wo
 | OSM | 5 | **strategic risks** | The risk carried by strategic choices (Strategic Value Creation → Enterprise Risk Mgmt). It counts as feedback, not work: it returns to the risk owner what the chosen priorities expose, for acceptance against the risk appetite that *constrains* them |
 | CVDM | 1 | **experience feedback** | How the customer felt at a journey step (Customer/User → Value Proposition). It lands on the whole layer because it is about the proposition as a whole; the later loops narrow it to an element |
 | CVDM | 2 | **journey insights** | Where friction, gaps, and misalignments sit in the journey — where the promised value breaks (Customer Journey → Value Proposition) |
-| CVDM | 3 | **delivery learning** | Which value stage is not delivering its outcome (Value → Value Stage) |
+| CVDM | 3 | **delivery learning** | Which value stage is not delivering its outcome (Customer Outcome → Value Stage) |
 | CVDM | 4 | **performance optimization** | Which capability or process to fix (Value Stage → Capability) |
 | CVDM | 5 | **strategic signals** | Whether strategic priorities still hold for the value stream — consolidated by the product team for OSM to decide (Value Proposition → Value Stream) |
 | PTS | — | **results & learnings** | What the product team achieved and learned (product team → Objectives by value stream) |
@@ -149,14 +151,14 @@ Every arrow in the IIVCS diagrams carries a label from this vocabulary, and a wo
 | Word | Where it appears |
 |---|---|
 | **consists of** | CVDM: Customer Journey *consists of* Journey Steps; Value Stream *consists of* Value Stages |
-| **promises** | CVDM: Value Proposition *promises* Values |
+| **promises** | CVDM: Value Proposition *promises* Customer Outcomes |
 | **runs on** | IIVCS: each framework *runs on* the Value Streams common spine (dashed red lines) |
 | **underpins** | PTS: Product Mindset *underpins* every phase — a foundation, not a flow. IIVCS: Product Mindset *underpins* each framework (dashed brown lines) |
 | **learn (measure) / decide (prioritize)** | PTS: each phase's up and down arrows to and from the Continuous Feedback band |
 
 ### Distinctions
 
-- **delivers vs reaches** — a value stream *delivers* its value proposition, and a product or service *delivers* a value: the organization produces and hands over what it promised. Value then *reaches* the customer, where it is realized as an outcome. *Delivers* is the organization's act; *reaches* is the value's arrival.
+- **delivers vs serves vs realizes** — a value stream *delivers* its value proposition: the organization produces and hands over what it promised. A product or service *serves* a customer outcome: it is the offering the customer uses to pursue it, read in that use. The customer *realizes* the outcome, read in the value stage's realized outcome. *Delivers* is the organization's act, *serves* is the offering's, and *realizes* is the customer's.
 - **empower vs enables** — *empower* is about people (the POM Enablers give teams the authority and means to own outcomes); *enables* is about ability (a capability makes a value stage possible; PTS supplies CVDM with teams and capabilities).
 - **decides vs sets** — *decides* is making the choice (leadership); *sets* is fixing the target others then work to (value priorities, value-stream outcomes).
 - **constrains vs flags risk** — *constrains* is a standing limit (risk appetite); *flags risk* is a signal raised when something needs attention.
