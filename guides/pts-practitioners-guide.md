@@ -14,6 +14,7 @@
 | **Who must be in the room** | Executive sponsor (mandate), value-stream owners, each Core team's accountable product role and cross-functional team leads (product, engineering, design, ops), HR/org-design (team topology), change & comms lead (Launch) |
 | **Key inputs** | OSM's governed value-stream outcomes and priorities; value-stream inventory; current org/team structure; Product Mindset maturity |
 | **Key outputs** | An activated Product Operating Model (4 POM Enablers); cross-functional teams structured around value streams; a running product lifecycle; Organizational [Adoption, Engagement, Retention (AER)](../aer.md) measurement |
+| **Templates** | Fill-in forms for this guide's outputs: [PTS templates](../templates/pts-templates.md) |
 | **Typical timeframe** | Initial stand-up: a pilot on one value stream, for the duration it needs to run; widening thereafter. Lifecycle: continuous and overlapping |
 
 > **New to the [Insheights Integrated Value Creation System (IIVCS)](../README.md)?** This guide uses system terms — POM and the POM Enablers, value stream, value-stream outcome, [Efficiency, Experience, Effectiveness (3E)](../3e.md), AER, the 8 Values, OSM, CVDM, Product Mindset — defined in the [Glossary](../glossary.md). [Framework Positioning](../positioning.md) explains how PTS relates to the other frameworks in a few minutes; read it first if you are starting here.

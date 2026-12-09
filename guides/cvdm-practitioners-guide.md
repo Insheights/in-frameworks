@@ -14,6 +14,7 @@
 | **Who must be in the room** | Customer-facing team members, delivery/operations members, the value-stream owner, and someone who owns each capability the journey depends on |
 | **Key inputs** | The teams and capabilities supplied by PTS; the value-stream outcome from [Organization Strategy Model (OSM)](../README.md#osm--organization-strategy-model); customer journey knowledge; the value proposition |
 | **Key outputs** | A journey-to-value-stream map; defined value stages with value propositions; operationalized capabilities/processes; [Efficiency, Experience, Effectiveness (3E)](../3e.md) + Customer [Adoption, Engagement, Retention (AER)](../aer.md) instrumentation; five active feedback loops |
+| **Templates** | Fill-in forms for this guide's outputs: [CVDM templates](../templates/cvdm-templates.md) |
 | **Typical timeframe** | Initial map and instrumentation: one to two working sessions per value stream. Feedback loops: continuous thereafter |
 
 > **New to the [Insheights Integrated Value Creation System (IIVCS)](../README.md)?** This guide uses system terms — value stream, value stage, capability, value proposition, 3E, AER, the 8 Values, OSM, PTS, Product Mindset — defined in the [Glossary](../glossary.md). [Framework Positioning](../positioning.md) explains how CVDM relates to the other frameworks in a few minutes; read it first if you are starting here.
