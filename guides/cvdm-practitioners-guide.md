@@ -79,9 +79,9 @@ Each step below is an action. Complete them in order — later steps depend on e
 
 ### Step 2 — Define value stages and their value propositions
 
-**What you do:** For each value stage, define what value it delivers to the customer and the realized outcome that proves it. The value stage is where the value proposition becomes a concrete promise at a specific point in the journey.
+**What you do:** For each value stage, define the [Customer Outcome](../glossary.md#architecture-elements) it fulfills and the realized outcome that proves it. The value stage is where the value proposition becomes a concrete promise at a specific point in the journey.
 
-**Key question this step answers:** *What value does each stage deliver, and what realized outcome proves it landed?*
+**Key question this step answers:** *Which customer outcome does each stage fulfill, and what realized outcome proves it landed?*
 
 **Inputs:** Journey-to-value-stream map (Step 1); the value proposition
 **Output:** Defined value stages — each with a stated value promise, a realized-outcome definition and a target band
@@ -104,7 +104,7 @@ Each step below is an action. Complete them in order — later steps depend on e
 **Output:** An operational definition per value stage — products/services, capabilities, processes, and information concepts with their flows
 
 **Guidance:**
-- Work down the architecture: Value Stage → Capability → Process → Product/Service, with Information concepts feeding the capabilities. Each value stage is delivered by capabilities, which run processes, which the customer meets as products/services.
+- Work down the architecture: Value Stage → Capability → Process → Product/Service, with Information concepts feeding the capabilities. Each value stage is enabled by capabilities, which run processes, which the customer meets as products/services.
 - Information flows are not an afterthought. A value stage fails most often not because a capability is missing, but because information does not flow between capabilities at the moment the customer needs it.
 - **Select capabilities from the map; do not invent them locally.** If a value stage needs a capability the map does not have, propose it to OSM, which decides it; PTS then gives it an owning team. A capability sourced from a partner is selected like any other, and its accountable internal team is named here.
 - Cross-functional ownership applies here: the team owns the full chain for the value stage, not a single process with handoffs to other teams. Consuming a capability owned by a Shared or Platform-Enabled team, on agreed terms or as self-service, is not a handoff. If delivering a value stage needs an ad-hoc handoff outside the team, revisit the PTS team topology.
